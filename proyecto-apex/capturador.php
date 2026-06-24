@@ -1,8 +1,11 @@
 <?php
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
 // Datos de conexión
 $host = '127.0.0.1';
 $user = 'apex_user';
-$pass = 'Apex2026!';
+$pass = 'Apex2026';
 $db   = 'apex_db';
 
 // Conexión directa nativa con MySQLi
